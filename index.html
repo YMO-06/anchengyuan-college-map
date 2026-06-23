@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>安城院二级学院专业分布</title>
+  <meta name="description" content="安徽城市管理职业学院二级学院专业分布数据展厅，展示新桥校区与新站校区的学院布局、专业数量与结构信息。">
+  <meta name="theme-color" content="#06101c">
+  <meta property="og:title" content="安城院二级学院专业分布数据展厅">
+  <meta property="og:description" content="查看安徽城市管理职业学院二级学院、专业数量与双校区分布的沉浸式数据展示。">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div class="hero-backdrop"></div>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">安徽城市管理职业学院</p>
+          <h1>二级学院专业分布数据展厅</h1>
+          <p class="hero-text">
+            以沉浸式 3D 数据场景呈现 2026 - 2027 年专业布局，帮助快速查看学院规模、校区分布与专业结构。
+          </p>
+          <div class="hero-metrics" id="heroMetrics"></div>
+        </div>
+        <div class="hero-stage">
+          <div class="stage-toolbar">
+            <div class="segment" id="campusFilters" aria-label="校区筛选"></div>
+            <button class="ghost-button" id="sortButton" type="button">按专业数排序</button>
+          </div>
+          <div class="canvas-frame">
+            <canvas id="sceneCanvas" width="1200" height="760" aria-label="学院三维图表"></canvas>
+            <div class="canvas-overlay">
+              <div class="tip">拖动可旋转视角，悬停可查看学院详情</div>
+              <div class="legend">
+                <span><i class="swatch swatch-cyan"></i>新桥校区</span>
+                <span><i class="swatch swatch-violet"></i>新站校区</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="insight-band">
+        <div class="section-head">
+          <p class="eyebrow">Campus Intelligence</p>
+          <h2>校区与学院结构</h2>
+        </div>
+        <div class="insight-layout">
+          <div class="campus-overview" id="campusOverview"></div>
+          <aside class="detail-panel" id="detailPanel">
+            <p class="detail-label">当前聚焦</p>
+            <h3 id="detailTitle">智能制造与交通学院</h3>
+            <p class="detail-campus" id="detailCampus">新桥校区</p>
+            <div class="detail-stats">
+              <div>
+                <span class="detail-number" id="detailCount">8</span>
+                <span class="detail-caption">专业数量</span>
+              </div>
+              <div>
+                <span class="detail-number" id="detailRank">01</span>
+                <span class="detail-caption">规模排序</span>
+              </div>
+            </div>
+            <ul class="major-list" id="majorList"></ul>
+          </aside>
+        </div>
+      </section>
+
+      <section class="college-band">
+        <div class="section-head">
+          <p class="eyebrow">College Atlas</p>
+          <h2>学院全景</h2>
+        </div>
+        <div class="college-grid" id="collegeGrid"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="./script.js?v=20260623b"></script>
+</body>
+</html>
